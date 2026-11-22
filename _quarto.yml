@@ -1,8 +1,9 @@
 project:
   type: website
-  # Google Search Console ownership file; must be copied to the site root as-is
+  # Search engine ownership files; must be copied to the site root as-is
   resources:
-    - googleaef06e776e0128df.html
+    - googleaef06e776e0128df.html   # Google Search Console
+    - BingSiteAuth.xml              # Bing Webmaster Tools
 
 website:
   title: "Dr. Lyndon B. Duff"
