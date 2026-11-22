@@ -1,6 +1,7 @@
 ---
 title: "Contact"
 subtitle: "Collaborations, talks, media, and outreach"
+description: "Contact Dr. Lyndon B. Duff about research collaborations, talks, media requests, and outreach."
 ---
 
 I welcome inquiries regarding research collaborations, speaking engagements, media interviews, and outreach activities related to behavioural ecology, social evolution, and bee behaviour.

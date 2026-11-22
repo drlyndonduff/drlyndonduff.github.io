@@ -1,6 +1,7 @@
 ---
 title: "News & Outreach"
 subtitle: "Sharing carpenter bee science beyond academia"
+description: "News, media, and outreach from Dr. Lyndon B. Duff, sharing carpenter bee science beyond academia."
 ---
 
 Communicating science beyond academia is an important part of my research. My work on the behavioural ecology, social organization, and reproductive biology of eastern carpenter bees has been featured through university profiles, research networks, scientific publications, outreach activities, and conference presentations.

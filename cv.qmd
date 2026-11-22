@@ -1,12 +1,27 @@
 ---
 title: "Curriculum Vitae"
 subtitle: "Behavioural ecology · Social evolution · Bee biology"
+description: "Curriculum vitae of Dr. Lyndon B. Duff, behavioural ecologist working on social evolution and bee biology."
 toc: true
 toc-title: "On this page"
 toc-location: right
+format-links: false
+filters:
+  - cv-pdf.lua
+format:
+  html: default
+  typst:
+    toc: false
+    papersize: us-letter
+    margin:
+      x: 0.85in
+      y: 0.75in
+    mainfont: "Libertinus Serif"
+    fontsize: 10.5pt
 ---
 
 ::: {.link-row}
+[<i class="bi bi-file-earmark-pdf-fill" aria-hidden="true"></i> Download CV (PDF)](cv.pdf){.btn-pill download="Lyndon-Duff-CV.pdf"}
 [<i class="bi bi-person-badge-fill" aria-hidden="true"></i> ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
 [<i class="bi bi-mortarboard-fill" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
 [<i class="bi bi-journal-text" aria-hidden="true"></i> ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}

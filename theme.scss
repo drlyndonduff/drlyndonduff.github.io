@@ -559,3 +559,10 @@ div.quarto-about-jolla p.subtitle.lead {
   color: $muted;
   font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.2rem);
 }
+
+/* Page descriptions are for search engines (meta tags) only; the subtitle
+   already says this on the page, so keep the title block unchanged */
+#title-block-header .description,
+.quarto-title-block .description {
+  display: none;
+}

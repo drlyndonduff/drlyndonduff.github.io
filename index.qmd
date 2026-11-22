@@ -1,6 +1,7 @@
 ---
 title: "Dr. Lyndon B. Duff"
 subtitle: "Behavioural ecologist studying social ecology and evolution in carpenter bees"
+description: "Dr. Lyndon B. Duff is a behavioural ecologist at the University of Victoria studying social organization, dispersal, and social evolution in carpenter bees."
 image: images/profile/profile.png
 pagetitle: "Dr. Lyndon B. Duff · Behavioural Ecology"
 title-block-banner: false

@@ -1,6 +1,7 @@
 ---
 title: "Gallery"
 subtitle: "Carpenter bees in the field and in the nest"
+description: "Photos of carpenter bees in the field and in the nest, from the research of Dr. Lyndon B. Duff."
 lightbox: true
 ---
 

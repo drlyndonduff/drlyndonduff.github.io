@@ -1,6 +1,7 @@
 ---
 title: "Research"
 subtitle: "How individual behavioural decisions scale up to social structure"
+description: "Research by Dr. Lyndon B. Duff on how individual behavioural decisions scale up to social structure in carpenter bees."
 ---
 
 My research examines how ecological and evolutionary processes shape social organization in facultatively social carpenter bees. I am particularly interested in how individual behavioural decisions scale to population-level social structure, and how patterns of cooperation, dispersal, and reproduction contribute to the formation and maintenance of social groups.

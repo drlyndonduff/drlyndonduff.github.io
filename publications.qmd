@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 subtitle: "Behavioural ecology, social evolution, dispersal, and social networks in bees"
+description: "Publications by Dr. Lyndon B. Duff on behavioural ecology, social evolution, dispersal, and social networks in bees."
 ---
 
 ::: {.link-row}
@@ -30,7 +31,7 @@ subtitle: "Behavioural ecology, social evolution, dispersal, and social networks
 
 [Diversity of fungi from the mound nests of *Formica ulkei* and adjacent non-nest soils.]{.pub-title}
 
-**Duff, L.B.**, Urichuk, T.M., Hodgins, L.N., Young, J.R., and Untereiner, W.A. *Canadian Journal of Microbiology.*
+**Duff, L.B.**, Urichuk, T.M., Hodgins, L.N., Young, J.R., and Untereiner, W.A. *Canadian Journal of Microbiology* **62**, 562–571.
 
 [<i class="bi bi-link-45deg" aria-hidden="true"></i> doi:10.1139/cjm-2015-0628](https://doi.org/10.1139/cjm-2015-0628){.btn-pill}
 :::
