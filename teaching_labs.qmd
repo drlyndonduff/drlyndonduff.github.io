@@ -1,6 +1,7 @@
 ---
 title: "Teaching Labs"
 subtitle: "Interactive lab activities for undergraduate biology"
+description: "Interactive undergraduate biology lab activities by Dr. Lyndon B. Duff, including the BIOL 215 Island Biogeography Lab and the Biol 312 Parasitoid Dashboard."
 author: Dr. Lyndon B. Duff
 ---
 
@@ -18,6 +19,22 @@ Interactive asynchronous labs built for the purpose of teaching online undergrad
 Examining the species diversity of islands with varying sizes. Do bigger islands hold more species? Budding ecologists map islands on the BC coast and in the Galápagos, measure their area and isolation on satellite imagery. Then, examine the species–area relationship with plant and bird data from the Hakai Institute's 100 Islands Project. For every result, students can see and edit the R code behind it. The first load takes up to two minutes while R starts in the browser.
 
 [Open the lab →](https://drlyndonduff.github.io/island-biogeography-lab/)
+:::
+
+:::
+
+## Biol 312 - Entomology
+
+::: {.card-grid}
+
+::: {.tile}
+[<i class="bi bi-bug" aria-hidden="true"></i>]{.tile-icon}
+
+#### Parasitoid Dashboard
+
+Results dashboard for the parasitoid contest labs with *Trissolcus japonicus*. Pairs of females, infected (WI) or uninfected (U) with a bacterial symbiont, compete for a host egg mass. The dashboard compares the three dyad types with mixed models: contests, behaviour and its sequences, female identity, competition, offspring sex ratio, and the behaviours added to the ethogram based on student observations. It opens on a simulated class data set; students upload their class workbook to see their own results and download a figure set for their papers. The workbook stays in the browser and nothing is saved. The first load takes one to three minutes while R starts in the browser.
+
+[Open the dashboard →](https://drlyndonduff.github.io/parasitoid-dashboard/)
 :::
 
 :::
