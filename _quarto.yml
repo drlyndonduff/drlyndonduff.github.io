@@ -1,5 +1,8 @@
 project:
   type: website
+  # Google Search Console ownership file; must be copied to the site root as-is
+  resources:
+    - googleaef06e776e0128df.html
 
 website:
   title: "Dr. Lyndon B. Duff"
