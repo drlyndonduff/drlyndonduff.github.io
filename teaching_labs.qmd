@@ -32,7 +32,7 @@ Examining the species diversity of islands with varying sizes. Do bigger islands
 
 #### Parasitoid Dashboard
 
-Results dashboard for the parasitoid contest labs with *Trissolcus japonicus*. Pairs of females, infected (WI) or uninfected (U) with a bacterial symbiont, compete for a host egg mass. The dashboard compares the three dyad types with mixed models: contests, behaviour and its sequences, female identity, competition, offspring sex ratio, and the behaviours added to the ethogram based on student observations. It opens on a simulated class data set; students upload their class workbook to see their own results and download a figure set for their papers. The workbook stays in the browser and nothing is saved. The first load takes one to three minutes while R starts in the browser.
+Results dashboard for the parasitoid contest labs with *Trissolcus japonicus*. Pairs of females, infected (I) or uninfected (U) with a bacterial symbiont, compete for a host egg mass. The dashboard compares the three dyad types with mixed models: contests, behaviour and its sequences, female identity, competition, offspring sex ratio, and the behaviours added to the ethogram based on student observations. It opens on a simulated class data set; students upload their class workbook to see their own results and download a figure set for their papers. The workbook stays in the browser and nothing is saved. The first load takes one to three minutes while R starts in the browser.
 
 [Open the dashboard →](https://drlyndonduff.github.io/parasitoid-dashboard/)
 :::
