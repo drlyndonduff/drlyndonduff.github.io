@@ -155,11 +155,11 @@ div.quarto-about-jolla {
   margin: 1.2rem 0 1.6rem;
 }
 
-// Boxes are filled with the gold that used to be the strip along their top
+// Boxes are outlined all the way round in gold
 .tile {
-  background: $bee-gold;
+  background: #fff;
   color: $ink;
-  border: none;
+  border: 2px solid $bee-gold;
   border-radius: $border-radius-lg;
   padding: 1.1rem 1.2rem 1rem;
   box-shadow: 0 2px 8px rgba(31, 53, 28, 0.06);
@@ -346,7 +346,8 @@ div.quarto-about-jolla {
 // ---------- Publications ----------------------------------------------------
 
 .pub {
-  background: $bee-gold;
+  background: #fff;
+  border: 2px solid $bee-gold;
   border-radius: $border-radius;
   padding: 0.85rem 1.1rem;
   margin: 0.8rem 0;
@@ -460,7 +461,8 @@ div.quarto-about-jolla {
 // ---------- Callout-style note ----------------------------------------------
 
 .note-box {
-  background: $bee-gold;
+  background: #fff;
+  border: 2px solid $bee-gold;
   border-radius: $border-radius;
   padding: 0.8rem 1.1rem;
   margin: 1rem 0 1.6rem;
