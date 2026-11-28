@@ -5,24 +5,26 @@ description: "Dr. Lyndon B. Duff is a behavioural ecologist at the University of
 image: images/profile/profile.png
 pagetitle: "Dr. Lyndon B. Duff · Behavioural Ecology"
 title-block-banner: false
-about:
-  template: jolla
-  image-shape: round
-  image-width: 13em
-  links:
-    - icon: mortarboard-fill
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en
-    - icon: person-badge-fill
-      text: ORCID
-      href: https://orcid.org/0000-0001-9939-5417
-    - icon: journal-text
-      text: ResearchGate
-      href: https://www.researchgate.net/profile/Lyndon-Duff
-    - icon: building
-      text: UVic Biology
-      href: https://www.uvic.ca/science/biology/people/instructors/index.php
+body-classes: home-page
 ---
+
+::: {.feature .hero}
+::: {.feature-text}
+<h1 class="hero-title">Dr. Lyndon B. Duff</h1>
+
+[Behavioural ecologist studying social ecology and evolution in carpenter bees]{.hero-subtitle}
+
+::: {.link-row}
+[Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
+[ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
+[ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
+[UVic Biology](https://www.uvic.ca/science/biology/people/instructors/index.php){.btn-pill}
+:::
+:::
+::: {.feature-img .hero-img}
+![](images/profile/profile.png){fig-alt="Portrait of Dr. Lyndon B. Duff"}
+:::
+:::
 
 ::: {.lead-text}
 I am a behavioural ecologist interested in how ecological and evolutionary processes shape social organization, cooperation, dispersal, and reproductive behaviour.
@@ -39,40 +41,30 @@ Using long-term field studies of large carpenter bees (*Xylocopa virginica*), I 
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-people-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Facultative sociality
 
 Long-term study of facultatively social carpenter bees.
 :::
 
 ::: {.tile}
-[<i class="bi bi-diagram-3-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Social networks
 
 Social network analysis of bee associations.
 :::
 
 ::: {.tile}
-[<i class="bi bi-geo-alt-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Nest fidelity & dispersal
 
 Nest fidelity and dispersal dynamics.
 :::
 
 ::: {.tile}
-[<i class="bi bi-cloud-sun-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Environment & reproduction
 
 Environmental drivers of reproductive behaviour.
 :::
 
 ::: {.tile}
-[<i class="bi bi-bezier2" aria-hidden="true"></i>]{.tile-icon}
-
 #### Social evolution
 
 Behavioural mechanisms underlying social evolution.
@@ -97,8 +89,6 @@ Behavioural mechanisms underlying social evolution.
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-search" aria-hidden="true"></i>]{.tile-icon}
-
 #### Research
 
 Research themes, study systems, and ongoing projects.
@@ -107,8 +97,6 @@ Research themes, study systems, and ongoing projects.
 :::
 
 ::: {.tile}
-[<i class="bi bi-journal-richtext" aria-hidden="true"></i>]{.tile-icon}
-
 #### Publications
 
 Peer-reviewed publications and manuscripts in progress.
@@ -117,8 +105,6 @@ Peer-reviewed publications and manuscripts in progress.
 :::
 
 ::: {.tile}
-[<i class="bi bi-file-earmark-person" aria-hidden="true"></i>]{.tile-icon}
-
 #### CV
 
 Academic appointments, awards, and experience.

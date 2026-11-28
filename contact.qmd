@@ -7,17 +7,15 @@ description: "Contact Dr. Lyndon B. Duff about research collaborations, talks, m
 I welcome inquiries regarding research collaborations, speaking engagements, media interviews, and outreach activities related to behavioural ecology, social evolution, and bee behaviour.
 
 ::: {.link-row}
-[<i class="bi bi-building" aria-hidden="true"></i> University of Victoria profile](https://www.uvic.ca/science/biology/people/instructors/index.php){.btn-pill}
-[<i class="bi bi-person-badge-fill" aria-hidden="true"></i> ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
-[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
-[<i class="bi bi-journal-text" aria-hidden="true"></i> ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
+[University of Victoria profile](https://www.uvic.ca/science/biology/people/instructors/index.php){.btn-pill}
+[ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
+[Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
+[ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
 :::
 
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-building" aria-hidden="true"></i>]{.tile-icon}
-
 #### University of Victoria
 
 I currently serve as a Senior Laboratory Instructor in the Department of Biology at the University of Victoria. Contact information, office location, and institutional details are available through my official university profile.
@@ -26,8 +24,6 @@ I currently serve as a Senior Laboratory Instructor in the Department of Biology
 :::
 
 ::: {.tile}
-[<i class="bi bi-megaphone-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Media and outreach
 
 For media requests, guest lectures, outreach events, or research collaborations, please contact me through my University of Victoria profile page.

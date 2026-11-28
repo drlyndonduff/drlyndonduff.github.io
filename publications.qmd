@@ -5,9 +5,9 @@ description: "Publications by Dr. Lyndon B. Duff on behavioural ecology, social 
 ---
 
 ::: {.link-row}
-[<i class="bi bi-person-badge-fill" aria-hidden="true"></i> ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
-[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?hl=en&user=rIDnf2UAAAAJ){.btn-pill}
-[<i class="bi bi-journal-text" aria-hidden="true"></i> ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
+[ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=rIDnf2UAAAAJ){.btn-pill}
+[ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
 :::
 
 ## Peer-reviewed publications
@@ -21,7 +21,7 @@ description: "Publications by Dr. Lyndon B. Duff on behavioural ecology, social 
 
 **Duff, L.B.**, Proulx, A.N.M., Corbin, L.A.-J., and Richards, M.H. *The Canadian Entomologist* **155**, e10.
 
-[<i class="bi bi-link-45deg" aria-hidden="true"></i> doi:10.4039/tce.2022.51](https://doi.org/10.4039/tce.2022.51){.btn-pill}
+[doi:10.4039/tce.2022.51](https://doi.org/10.4039/tce.2022.51){.btn-pill}
 :::
 
 ### 2016
@@ -33,7 +33,7 @@ description: "Publications by Dr. Lyndon B. Duff on behavioural ecology, social 
 
 **Duff, L.B.**, Urichuk, T.M., Hodgins, L.N., Young, J.R., and Untereiner, W.A. *Canadian Journal of Microbiology* **62**, 562–571.
 
-[<i class="bi bi-link-45deg" aria-hidden="true"></i> doi:10.1139/cjm-2015-0628](https://doi.org/10.1139/cjm-2015-0628){.btn-pill}
+[doi:10.1139/cjm-2015-0628](https://doi.org/10.1139/cjm-2015-0628){.btn-pill}
 :::
 
 ## Manuscripts in progress

@@ -11,8 +11,6 @@ Communicating science beyond academia is an important part of my research. My wo
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Brock Bee Lab research profile
 
 My doctoral research examined how environmental variation and social behaviour influence maternal investment, reproduction, and social organization in eastern carpenter bees.
@@ -21,8 +19,6 @@ My doctoral research examined how environmental variation and social behaviour i
 :::
 
 ::: {.tile}
-[<i class="bi bi-award-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### PhD thesis defence
 
 Brock University highlighted my PhD research examining environmental and social influences on foraging behaviour, maternal investment, and mating frequency in eastern carpenter bees.
@@ -31,8 +27,6 @@ Brock University highlighted my PhD research examining environmental and social 
 :::
 
 ::: {.tile}
-[<i class="bi bi-building" aria-hidden="true"></i>]{.tile-icon}
-
 #### University of Victoria
 
 Currently serving as a Senior Laboratory Instructor in the Department of Biology at the University of Victoria.
@@ -47,8 +41,6 @@ Currently serving as a Senior Laboratory Instructor in the Department of Biology
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-camera-video-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### Inside the Brock Bee Lab
 
 A short video showcasing research activities and field studies conducted through the Brock Bee Lab.
@@ -60,8 +52,6 @@ A short video showcasing research activities and field studies conducted through
 Add the YouTube channel once the link is ready:
 
 ::: {.tile}
-[<i class="bi bi-youtube" aria-hidden="true"></i>]{.tile-icon}
-
 #### YouTube channel
 
 Videos highlighting the biology, behaviour, nesting ecology, and social behaviour of eastern carpenter bees.
@@ -77,8 +67,6 @@ Videos highlighting the biology, behaviour, nesting ecology, and social behaviou
 ::: {.card-grid}
 
 ::: {.tile}
-[<i class="bi bi-people-fill" aria-hidden="true"></i>]{.tile-icon}
-
 #### BeeCon
 
 Research from the Brock Bee Lab has been presented at BeeCon, York University's annual conference devoted to bee ecology, evolution, and conservation.
@@ -87,8 +75,6 @@ Research from the Brock Bee Lab has been presented at BeeCon, York University's 
 :::
 
 ::: {.tile}
-[<i class="bi bi-flower1" aria-hidden="true"></i>]{.tile-icon}
-
 #### BEEc
 
 Centre for Bee Ecology, Evolution and Conservation at York University.

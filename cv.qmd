@@ -21,10 +21,10 @@ format:
 ---
 
 ::: {.link-row}
-[<i class="bi bi-file-earmark-pdf-fill" aria-hidden="true"></i> Download CV (PDF)](cv.pdf){.btn-pill download="Lyndon-Duff-CV.pdf"}
-[<i class="bi bi-person-badge-fill" aria-hidden="true"></i> ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
-[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
-[<i class="bi bi-journal-text" aria-hidden="true"></i> ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
+[Download CV (PDF)](cv.pdf){.btn-pill download="Lyndon-Duff-CV.pdf"}
+[ORCID](https://orcid.org/0000-0001-9939-5417){.btn-pill}
+[Google Scholar](https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en){.btn-pill}
+[ResearchGate](https://www.researchgate.net/profile/Lyndon-Duff){.btn-pill}
 :::
 
 ::: {.note-box}

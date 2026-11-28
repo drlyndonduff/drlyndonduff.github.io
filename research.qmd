@@ -9,20 +9,17 @@ My research examines how ecological and evolutionary processes shape social orga
 Using long-term field studies, behavioural observations, social-network approaches, and statistical modelling, my work focuses on facultatively social carpenter bees as a model system for understanding the origins and maintenance of sociality.
 
 ::: {.feature}
-::: {.feature-img}
-![](images/social/xv_1.jpg){fig-alt="Eastern carpenter bee in the field"}
-:::
 ::: {.feature-text}
 ## Social organization in carpenter bees
 
 Understanding how reproductive behaviour, nest use, and social interactions contribute to the formation and maintenance of social groups.
 :::
+::: {.feature-img}
+![](images/social/xv_1.jpg){fig-alt="Eastern carpenter bee in the field"}
+:::
 :::
 
-::: {.feature .reverse}
-::: {.feature-img}
-![](images/social/xv_3.jpg){fig-alt="Several carpenter bees sharing a nesting area"}
-:::
+::: {.feature}
 ::: {.feature-text}
 ## Sleeping associations and social networks
 
@@ -37,12 +34,12 @@ My current work examines sex-specific patterns of sleeping associations in carpe
 
 These studies provide insight into the social relationships that occur outside of reproductive and foraging contexts.
 :::
+::: {.feature-img}
+![](images/social/xv_3.jpg){fig-alt="Several carpenter bees sharing a nesting area"}
+:::
 :::
 
 ::: {.feature}
-::: {.feature-img}
-![](images/field/xv_5.jpg){fig-alt="Marked carpenter bee used in studies of movement and nest fidelity"}
-:::
 ::: {.feature-text}
 ## Nest fidelity, dispersal, and partner fidelity
 
@@ -55,12 +52,12 @@ Movement among nests can have important consequences for social structure, kin i
 
 Understanding how individuals move through populations provides an important link between behavioural decisions and population-level social organization.
 :::
+::: {.feature-img}
+![](images/field/xv_5.jpg){fig-alt="Marked carpenter bee used in studies of movement and nest fidelity"}
+:::
 :::
 
-::: {.feature .reverse}
-::: {.feature-img}
-![](images/brood/Xylocopa_virginica_brood_cells_w_pollen_balls.jpg){fig-alt="Brood cells containing pollen provisions"}
-:::
+::: {.feature}
 ::: {.feature-text}
 ## Environmental drivers of behaviour and reproduction
 
@@ -73,18 +70,21 @@ Environmental conditions influence behaviour at both individual and population l
 
 By integrating ecological and behavioural data, I seek to understand how environmental variation shapes social evolution.
 :::
+::: {.feature-img}
+![](images/brood/Xylocopa_virginica_brood_cells_w_pollen_balls.jpg){fig-alt="Brood cells containing pollen provisions"}
+:::
 :::
 
 ::: {.feature}
-::: {.feature-img}
-![](images/social/xv_2.jpg){fig-alt="Eastern carpenter bee at a nest entrance"}
-:::
 ::: {.feature-text}
 ## Current study system
 
 Most of my research focuses on large carpenter bees (*Xylocopa virginica*), a species that exhibits remarkable variation in social behaviour ranging from solitary nesting to cooperative social groups.
 
 This behavioural flexibility makes carpenter bees an excellent system for investigating the ecological and evolutionary processes that shape social evolution.
+:::
+::: {.feature-img}
+![](images/social/xv_2.jpg){fig-alt="Eastern carpenter bee at a nest entrance"}
 :::
 :::
 

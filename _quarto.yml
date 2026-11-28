@@ -14,6 +14,7 @@ website:
   twitter-card: true
   back-to-top-navigation: true
   page-navigation: false
+  search: false
 
   navbar:
     # Collapse to the menu button below 1200 px so the eight links never
@@ -36,29 +37,17 @@ website:
         text: Teaching Labs
       - href: contact.qmd
         text: Contact
-    right:
-      - icon: mortarboard-fill
-        href: https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en
-        aria-label: Google Scholar
-      - icon: person-badge-fill
-        href: https://orcid.org/0000-0001-9939-5417
-        aria-label: ORCID
-
   page-footer:
     left: "© 2026 Dr. Lyndon B. Duff"
     right:
-      - icon: mortarboard-fill
+      - text: "Google Scholar"
         href: https://scholar.google.com/citations?user=rIDnf2UAAAAJ&hl=en
-        aria-label: Google Scholar
-      - icon: person-badge-fill
+      - text: "ORCID"
         href: https://orcid.org/0000-0001-9939-5417
-        aria-label: ORCID
-      - icon: journal-text
+      - text: "ResearchGate"
         href: https://www.researchgate.net/profile/Lyndon-Duff
-        aria-label: ResearchGate
-      - icon: building
+      - text: "University of Victoria"
         href: https://www.uvic.ca/science/biology/people/instructors/index.php
-        aria-label: University of Victoria
 
 format:
   html:
