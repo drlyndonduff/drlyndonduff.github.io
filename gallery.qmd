@@ -25,14 +25,14 @@ Click any photo to enlarge it.
 :::
 
 
-## Male and female photomosaics
+## Female and male photomosaics
 
 Each face is built from thousands of tiles cut from my field photos of carpenter bees.
 
 ::: {.gallery .mosaics}
-![Male *Xylocopa virginica*: a photomosaic built from field photos of individually marked carpenter bees. Males have a pale yellow face.](images/mosaic/xylocopa_virginica_mosaic.jpg){fig-alt="Photomosaic of a male eastern carpenter bee's face, with its pale yellow face patch, made from many smaller carpenter bee photos" group="mosaic"}
-
 ![Female *Xylocopa virginica*: females have an all-black face. The yellow speckles are pollen grains picked up while foraging.](images/mosaic/xylocopa_virginica_female_mosaic.jpg){fig-alt="Photomosaic of a female eastern carpenter bee's black face dusted with yellow pollen, made from many smaller carpenter bee photos" group="mosaic"}
+
+![Male *Xylocopa virginica*: a photomosaic built from field photos of individually marked carpenter bees. Males have a pale yellow face.](images/mosaic/xylocopa_virginica_mosaic.jpg){fig-alt="Photomosaic of a male eastern carpenter bee's face, with its pale yellow face patch, made from many smaller carpenter bee photos" group="mosaic"}
 :::
 
 ## Male portraits

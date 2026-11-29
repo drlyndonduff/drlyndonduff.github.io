@@ -627,26 +627,58 @@ body.home-page #title-block-header {
   display: none;
 }
 
-// ---------- Site background: carpenter-bee photomosaic ---------------------
+// ---------- Site background: carpenter-bee photomosaics --------------------
 
-// The mosaic sits behind every page, fixed in place, under a cream wash so
-// text stays readable. Path is relative to this theme file; Quarto copies the image.
+// Every page: female mosaic on the left half, male on the right half
+// (stacked female-above-male on narrow screens), fixed in place under a light
+// cream wash. Paths are relative to this theme file; Quarto copies the images.
 body {
   background-color: $bee-cream;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+body::before {
+  left: 0;
   background-image:
     linear-gradient(rgba(251, 250, 246, 0.15), rgba(251, 250, 246, 0.15)),
     url("images/mosaic/xylocopa_virginica_female_mosaic.jpg");
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
 }
 
-// Gallery page keeps the male mosaic; every other page shows the female
-body.gallery-page {
+body::after {
+  right: 0;
   background-image:
     linear-gradient(rgba(251, 250, 246, 0.15), rgba(251, 250, 246, 0.15)),
     url("images/mosaic/xylocopa_virginica_mosaic.jpg");
+}
+
+@media (max-width: 767.98px) {
+  body::before,
+  body::after {
+    width: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  body::before {
+    bottom: 50%;
+  }
+
+  body::after {
+    top: 50%;
+  }
 }
 
 // Main text column gets its own soft panel so paragraphs never sit directly on the mosaic
@@ -660,12 +692,5 @@ body.gallery-page {
 @media (max-width: 767.98px) {
   #quarto-content > main.content {
     padding: 0.8rem 0.9rem 1rem;
-  }
-}
-
-// Fixed backgrounds stutter or fail on phones; let it scroll there instead
-@media (hover: none) {
-  body {
-    background-attachment: scroll;
   }
 }
