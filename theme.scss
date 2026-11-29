@@ -592,6 +592,17 @@ h2 {
   }
 }
 
+// ---------- Male and female photomosaics (show whole image, no crop) -------
+
+.gallery.mosaics {
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+
+  img {
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+}
+
 // Home page subtitle (jolla template renders it as p.subtitle.lead)
 div.quarto-about-jolla p.subtitle.lead {
   text-align: center;
@@ -614,4 +625,47 @@ div.quarto-about-jolla p.subtitle.lead {
 // Home page: the hero row shows the name and subtitle, so hide the default title block
 body.home-page #title-block-header {
   display: none;
+}
+
+// ---------- Site background: carpenter-bee photomosaic ---------------------
+
+// The mosaic sits behind every page, fixed in place, under a cream wash so
+// text stays readable. Path is relative to this theme file; Quarto copies the image.
+body {
+  background-color: $bee-cream;
+  background-image:
+    linear-gradient(rgba(251, 250, 246, 0.15), rgba(251, 250, 246, 0.15)),
+    url("images/mosaic/xylocopa_virginica_female_mosaic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+// Gallery page keeps the male mosaic; every other page shows the female
+body.gallery-page {
+  background-image:
+    linear-gradient(rgba(251, 250, 246, 0.15), rgba(251, 250, 246, 0.15)),
+    url("images/mosaic/xylocopa_virginica_mosaic.jpg");
+}
+
+// Main text column gets its own soft panel so paragraphs never sit directly on the mosaic
+#quarto-content > main.content {
+  background: rgba(251, 250, 246, 0.8);
+  border-radius: $border-radius-lg;
+  padding: 1.1rem 1.4rem 1.4rem;
+  box-shadow: 0 4px 24px rgba(31, 53, 28, 0.08);
+}
+
+@media (max-width: 767.98px) {
+  #quarto-content > main.content {
+    padding: 0.8rem 0.9rem 1rem;
+  }
+}
+
+// Fixed backgrounds stutter or fail on phones; let it scroll there instead
+@media (hover: none) {
+  body {
+    background-attachment: scroll;
+  }
 }
